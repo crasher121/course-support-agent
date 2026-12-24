@@ -1,0 +1,58 @@
+:root {
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172f28;
+  background: #f7f8f4;
+  --green: #204b3c;
+  --muted: #62706b;
+  --line: #dce3db;
+}
+* { box-sizing: border-box }
+body { margin: 0; height: 100dvh; display: flex; flex-direction: column }
+button, textarea { font: inherit; color: inherit }
+button {
+  background: white; border: 1px solid var(--line); cursor: pointer;
+  padding: 9px 16px; border-radius: 12px; font-size: 14px; transition: background .15s;
+}
+button:hover { background: #e8f3e5 }
+button:focus-visible, summary:focus-visible { outline: 3px solid #78af8a }
+button:disabled { opacity: .6; cursor: default }
+header, .brand, form { display: flex; align-items: center }
+header { gap: 25px; padding: 18px 5vw; border-bottom: 1px solid var(--line) }
+.brand { gap: 11px; font-size: 22px; font-weight: 680; letter-spacing: -.8px; margin-right: auto }
+.online { color: var(--muted); font-size: 13px }
+.online::before { content: ''; display: inline-block; border-radius: 50%; width: 7px; height: 7px; margin-right: 7px; background: #3b9169 }
+main { width: min(100%, 800px); margin: auto; flex: 1; min-height: 0; display: flex; flex-direction: column }
+#history { overflow-y: auto; flex: 1; padding: 22px 24px; display: flex; flex-direction: column; gap: 19px }
+#welcome { margin: auto 0; padding-block: 15px }
+.eyebrow { font-size: 11px; color: #41725c; font-weight: 700; letter-spacing: 1.7px }
+h1 { font-size: clamp(36px, 6vw, 56px); letter-spacing: -.045em; margin: 0; line-height: 1.15 }
+h1 + p { color: var(--muted); max-width: 470px; margin: 14px 0 26px; font-size: 18px }
+#examples { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px }
+#examples button { position: relative; text-align: left; padding: 17px 20px; color: var(--muted) }
+#examples b { display: block; font-size: 16px; color: var(--green); margin-bottom: 4px }
+#examples button::after { content: '↗'; position: absolute; top: 14px; right: 18px; font-size: 18px }
+small { display: block; margin-top: 13px; font-size: 12px; color: var(--muted) }
+footer { padding: 12px 24px 20px; text-align: center }
+form { background: white; border: 1px solid #c7d2ca; padding: 9px 10px 9px 19px; border-radius: 20px; box-shadow: 0 5px 18px #204b3c0a; gap: 10px }
+form:focus-within { border-color: #638779 }
+textarea { width: 100%; padding: 4px 0; resize: none; outline: none; border: 0; max-height: 140px }
+#send, .primary { color: white; background: var(--green); border: none }
+#send { display: grid; place-items: center; padding: 10px; border-radius: 14px }
+.primary:hover, #send:hover { background: #336d57 }
+.bubble { padding: 15px 19px; border-radius: 18px 18px 18px 4px; background: white; border: 1px solid var(--line); align-self: flex-start; max-width: 95%; overflow-wrap: anywhere }
+.user { align-self: flex-end; background: #e3f0d7; border-radius: 18px 18px 4px 18px; border: none }
+.message { margin: 0; white-space: pre-wrap }
+details { margin-top: 9px; font-size: 12px; color: var(--muted) }
+summary { cursor: pointer }
+.actions { display: flex; gap: 10px; margin-top: 15px }
+@media (max-width: 580px) {
+  header { gap: 8px; padding: 12px 15px }
+  .online { display: none }
+  #history { padding: 10px 15px }
+  #examples { grid-template-columns: 1fr; gap: 8px }
+  #examples button { padding: 10px 14px }
+  #examples b { margin: 0 }
+  h1 + p { font-size: 16px; margin: 10px 0 17px }
+  footer { padding: 8px 14px 12px }
+  textarea { font-size: 15px }
+}

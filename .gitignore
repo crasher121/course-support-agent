@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.runtime/
+*.db*
+*.gguf*
+.env
+.ruff_cache/

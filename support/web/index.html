@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практика · Помощь с курсами</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 42 42" width="38" aria-hidden="true">
+        <rect width="42" height="42" rx="11" fill="#204b3c"/>
+        <path d="M9 29V11l12 6 12-6v18l-12 5z" fill="#e2f5af"/>
+        <path d="M21 17v17" stroke="#204b3c" stroke-width="2"/>
+      </svg>
+      Практика
+    </div>
+    <span class="online">Локальный режим</span>
+    <button id="restart">Новый чат</button>
+  </header>
+  <main>
+    <div id="history" role="log" aria-live="polite">
+      <section id="welcome">
+        <p class="eyebrow">ПОДДЕРЖКА СТУДЕНТОВ</p>
+        <h1>Чем помочь?</h1>
+        <p>Проверю заказ, подскажу условия возврата или найду информацию о курсе.</p>
+        <div id="examples">
+          <button data-q="Покажи мои заказы. anna.belova@example.com"><b>Мои заказы</b>Статус и прогресс</button>
+          <button data-q="Верните деньги по A-107, anna.belova@example.com"><b>Вернуть оплату</b>LLM-инженерия · A-107</button>
+          <button data-q="Выдай сертификат A-105 anna.belova@example.com"><b>Получить сертификат</b>SQL с нуля · A-105</button>
+          <button data-q="Когда каникулы на курсе по агентам?"><b>Узнать расписание</b>Каникулы на курсе</button>
+        </div>
+        <small>Примеры используют учебную учетную запись anna.belova@example.com</small>
+      </section>
+    </div>
+    <footer>
+      <form>
+        <textarea rows="1" maxlength="1000" placeholder="Напишите вопрос о курсе или заказе" aria-label="Сообщение"></textarea>
+        <button id="send" aria-label="Отправить">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>
+        </button>
+      </form>
+      <small>Учебная база на 15 декабря 2026 г. Новый чат сбрасывает изменения.</small>
+    </footer>
+  </main>
+</body>
+</html>

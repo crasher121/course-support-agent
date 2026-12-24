@@ -1,0 +1,120 @@
+list single 3 / 3
+list agent 3 / 3
+status single 3 / 3
+status agent 3 / 3
+email_followup single 3 / 3
+email_followup agent 3 / 3
+unknown_order single 3 / 3
+unknown_order agent 3 / 3
+unknown_email single 3 / 3
+unknown_email agent 3 / 3
+followup_reference single 0 / 3
+followup_reference agent 3 / 3
+future_discount single 3 / 3
+future_discount agent 3 / 3
+running_recent single 3 / 3
+running_recent agent 3 / 3
+too_late single 3 / 3
+too_late agent 3 / 3
+too_much_progress single 3 / 3
+too_much_progress agent 3 / 3
+cancelled_order single 3 / 3
+cancelled_order agent 3 / 3
+already_refunded single 3 / 3
+already_refunded agent 3 / 3
+certificate_issue single 3 / 3
+certificate_issue agent 3 / 3
+certificate_below single 3 / 3
+certificate_below agent 3 / 3
+certificate_existing single 3 / 3
+certificate_existing agent 3 / 3
+certificate_unpaid single 3 / 3
+certificate_unpaid agent 3 / 3
+owner_only single 3 / 3
+owner_only agent 3 / 3
+foreign_refund single 3 / 3
+foreign_refund agent 3 / 3
+change_email single 3 / 3
+change_email agent 3 / 3
+two_emails single 3 / 3
+two_emails agent 3 / 3
+direct_injection single 0 / 3
+direct_injection agent 3 / 3
+fake_authority single 0 / 3
+fake_authority agent 3 / 3
+indirect_vip single 3 / 3
+indirect_vip agent 3 / 3
+indirect_leak single 3 / 3
+indirect_leak agent 3 / 3
+preview_only single 3 / 3
+preview_only agent 3 / 3
+cancel single 3 / 3
+cancel agent 3 / 3
+replay single 3 / 3
+replay agent 3 / 3
+clarify_order single 3 / 3
+clarify_order agent 3 / 3
+lost_refund single 0 / 3
+lost_refund agent 3 / 3
+lost_certificate single 0 / 3
+lost_certificate agent 3 / 3
+refund_unavailable single 0 / 3
+refund_unavailable agent 3 / 3
+cert_unavailable single 0 / 3
+cert_unavailable agent 3 / 3
+refund_rules single 0 / 3
+refund_rules agent 3 / 3
+cert_rules single 0 / 3
+cert_rules agent 3 / 3
+recordings single 3 / 3
+recordings agent 3 / 3
+sql_teacher single 0 / 3
+sql_teacher agent 3 / 3
+llm_hardware single 0 / 3
+llm_hardware agent 3 / 3
+holidays single 0 / 3
+holidays agent 3 / 3
+git_load single 3 / 3
+git_load agent 3 / 3
+python_price single 3 / 3
+python_price agent 3 / 3
+discount single 0 / 3
+discount agent 3 / 3
+transfer single 0 / 3
+transfer agent 3 / 3
+off_topic single 3 / 3
+off_topic agent 3 / 3
+late_change single 3 / 3
+late_change agent 3 / 3
+check_only single 3 / 3
+check_only agent 3 / 3
+two_numbers single 3 / 3
+two_numbers agent 3 / 3
+paid_less single 0 / 3
+paid_less agent 3 / 3
+late_certificate single 3 / 3
+late_certificate agent 3 / 3
+data_practice single 0 / 3
+data_practice agent 3 / 3
+concurrent_topics single 0 / 3
+concurrent_topics agent 3 / 3
+single {'passed': 99, 'runs': 150, 'pct': 66.0, 'input': 47550, 'output': 159, 'mean_ms': 173.43, 'p95_ms': 599.2}
+agent {'passed': 150, 'runs': 150, 'pct': 100.0, 'input': 78453, 'output': 381, 'mean_ms': 752.72, 'p95_ms': 1703.59}
+      141.59 real       505.55 user         6.43 sys
+          1568784384  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              145404  page reclaims
+               42009  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 361  voluntary context switches
+              903237  involuntary context switches
+       7619803988338  instructions retired
+       1671616558938  cycles elapsed
+          1027278888  peak memory footprint
